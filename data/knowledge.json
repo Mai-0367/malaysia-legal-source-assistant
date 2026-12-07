@@ -1,0 +1,92 @@
+[
+  {
+    "id": "employment_scope",
+    "domain": "employment",
+    "title": "Where the Employment Act 1955 applies",
+    "keywords": ["employment act", "coverage", "apply", "peninsular", "labuan", "sabah", "sarawak", "适用", "范围", "劳动法", "雇佣法", "半岛", "纳闽", "沙巴", "砂拉越"],
+    "answer_en": "The 2022 Employment Act amendments described by JTKSM apply in Peninsular Malaysia and the Federal Territory of Labuan. Sabah and Sarawak have separate labour ordinances. Check the relevant local authority before applying these rules elsewhere.",
+    "answer_zh": "马来西亚半岛劳工局说明：这里收录的《1955年雇佣法令》2022年修订内容适用于马来西亚半岛及纳闽联邦直辖区。沙巴和砂拉越适用各自的劳工条例，不能直接套用本助手的雇佣法答案。",
+    "jurisdiction": "Peninsular Malaysia and Labuan",
+    "sources": [{"title": "JTKSM — Employment Act (Amendment) 2022 FAQ, coverage Q5", "url": "https://jtksm.mohr.gov.my/sites/default/files/2023-02/FAQ%20Public%20Akta%20265%28Pindaan%292022.pdf"}]
+  },
+  {
+    "id": "employment_hours",
+    "domain": "employment",
+    "title": "Weekly working hours",
+    "keywords": ["working hours", "hours per week", "45 hours", "workweek", "工时", "工作时间", "每周", "45小时", "一周工作"],
+    "answer_en": "JTKSM's summary of the 2022 amendment states a maximum of 45 working hours per week. This card does not determine overtime pay or exceptions for an individual contract.",
+    "answer_zh": "马来西亚半岛劳工局的修订说明写明：每周最长工作时间为45小时。本条只解释一般工时规则，不能据此判断你的具体加班费或合同例外。",
+    "jurisdiction": "Peninsular Malaysia and Labuan",
+    "sources": [{"title": "JTKSM — Employment Act (Amendment) 2022", "url": "https://jtksm.mohr.gov.my/sites/default/files/2023-02/Employment%20Act%20%28Amendment%29%202022%20.pdf"}]
+  },
+  {
+    "id": "employment_annual_leave",
+    "domain": "employment",
+    "title": "Annual leave bands",
+    "keywords": ["annual leave", "vacation days", "holiday entitlement", "8 days", "12 days", "16 days", "年假", "年休假", "休假天数", "带薪假"],
+    "answer_en": "JTKSM lists paid annual leave per 12 months of continuous service as 8 days for less than 2 years, 12 days for 2 to under 5 years, and 16 days for 5 years or more. The rule can be affected by the facts of a particular employment relationship.",
+    "answer_zh": "马来西亚半岛劳工局列出的带薪年假标准（每连续服务12个月）是：少于2年8天；满2年但少于5年12天；满5年及以上16天。具体权益仍需结合你的雇佣关系核对。",
+    "jurisdiction": "Peninsular Malaysia and Labuan",
+    "sources": [{"title": "JTKSM — Leave under the Employment Act 1955", "url": "https://jtksm.mohr.gov.my/sites/default/files/2023-06/BPP2023%20-%20Cuti.pdf"}]
+  },
+  {
+    "id": "employment_parental_leave",
+    "domain": "employment",
+    "title": "Maternity and paternity leave",
+    "keywords": ["maternity", "paternity", "parental leave", "98 days", "7 days", "产假", "陪产假", "育儿", "98天", "7天"],
+    "answer_en": "JTKSM's 2022 amendment summary lists 98 days of maternity leave and 7 days of paternity leave. Eligibility and individual facts require checking the full law or JTKSM guidance.",
+    "answer_zh": "马来西亚半岛劳工局的2022年修订概要列出98天产假及7天陪产假。是否符合领取条件还需要核对法令全文和个人情况。",
+    "jurisdiction": "Peninsular Malaysia and Labuan",
+    "sources": [{"title": "JTKSM — Employment Act (Amendment) 2022", "url": "https://jtksm.mohr.gov.my/sites/default/files/2023-02/Employment%20Act%20%28Amendment%29%202022%20.pdf"}]
+  },
+  {
+    "id": "employment_complaint",
+    "domain": "employment",
+    "title": "How to make a labour complaint",
+    "keywords": ["labour complaint", "file complaint", "unpaid wages", "late salary", "employment contract", "payslip", "劳动投诉", "欠薪", "拖欠工资", "劳动局", "雇佣合同", "工资单", "申诉"],
+    "answer_en": "JTKSM accepts labour complaints by writing to a nearby labour office, email, SISPAA, walk-in, phone, or the Working for Workers app. It asks for the parties' contact details, the issue, and supporting documents such as an offer or employment contract and recent payslip. The complaint channel is different from filing a labour case.",
+    "answer_zh": "马来西亚半岛劳工局接受书面、邮件、SISPAA、到场、电话及 Working for Workers 应用程序的劳动投诉。通常需提供双方联系资料、投诉事项，以及录用信或雇佣合同、近期工资单等证明。一般投诉与正式提出劳动案件是不同程序。",
+    "jurisdiction": "Peninsular Malaysia and Labuan",
+    "sources": [{"title": "JTKSM — Procedure to Lodge Complaints", "url": "https://jtksm.mohr.gov.my/en/services/labour-complaint/acts-guidelines"}]
+  },
+  {
+    "id": "jpj_summons_types",
+    "domain": "traffic",
+    "title": "JPJ summons: payment or court",
+    "keywords": ["jpj", "compoundable", "non-compoundable", "summons", "court", "ticket", "罚单", "传票", "交通罚款", "法庭", "可和解", "不可和解", "缴费"],
+    "answer_en": "JPJ distinguishes compoundable summonses, which may be paid within the stated period, from non-compoundable summonses, which must be settled in the court named in the notice. Read the issuing agency and notice type before choosing a payment route.",
+    "answer_zh": "JPJ 将传票分为可缴纳罚款和不可缴纳罚款两类：前者可在通知规定期限内付款；后者须到传票指定的法庭处理。先核对开单机关及通知类型，再决定下一步。",
+    "jurisdiction": "Malaysia — JPJ summonses",
+    "sources": [{"title": "JPJ — Summons Payment Method", "url": "https://www.jpj.gov.my/en/how-to-pay-jpj-summons/"}]
+  },
+  {
+    "id": "jpj_payment_channels",
+    "domain": "traffic",
+    "title": "JPJ payment channels",
+    "keywords": ["jpj pay", "pay summons", "pay", "online", "myjpj", "myeg", "jpj office", "payment channel", "罚单怎么交", "缴纳罚单", "线上付款", "付款渠道", "JPJ付款"],
+    "answer_en": "JPJ lists myJPJ, its public portal, MyEG, and JPJ offices, branches, UTCs, and kiosks as payment channels. Some notices have extra steps; check the summons itself and the official JPJ page.",
+    "answer_zh": "JPJ 列出的付款渠道包括 myJPJ、JPJ 公共门户、MyEG，以及 JPJ 办公室、分局、UTC 和自助服务亭。部分通知需要先完成其他手续，应以传票和 JPJ 官方页面为准。",
+    "jurisdiction": "Malaysia — JPJ summonses",
+    "sources": [{"title": "JPJ — Summons Payment Method", "url": "https://www.jpj.gov.my/en/how-to-pay-jpj-summons/"}]
+  },
+  {
+    "id": "jpj_reduction",
+    "domain": "traffic",
+    "title": "JPJ compound reduction appeals",
+    "keywords": ["jpj reduction", "discount", "reduce", "reduce fine", "compound amount", "compound reduction", "appeal discount", "减免罚款", "罚款打折", "申请降低", "减轻罚款"],
+    "answer_en": "JPJ states that an appeal for a reduction of its compound amount is not available because rates are fixed in its system. This says nothing about disputing an incorrect PDRM record, which follows a different process.",
+    "answer_zh": "JPJ 官方页面说明，其定额罚款金额不能申请减免，因为金额已在系统中固定。这与质疑一条错误的 PDRM 罚单记录是不同问题。",
+    "jurisdiction": "Malaysia — JPJ compounds",
+    "sources": [{"title": "JPJ — Summons Payment Method", "url": "https://www.jpj.gov.my/en/how-to-pay-jpj-summons/"}]
+  },
+  {
+    "id": "pdrm_wrong_vehicle",
+    "domain": "traffic",
+    "title": "Incorrect PDRM summons record",
+    "keywords": ["pdrm", "mybayar", "wrong vehicle", "not my car", "incorrect plate", "wrong summons", "dispute summons", "警方罚单", "不是我的车", "不是我的", "错误车牌", "误开罚单", "申诉罚单", "罚单错误"],
+    "answer_en": "For a PDRM summons record that shows your registration number but a different vehicle, the MyBayar FAQ says to visit the traffic branch that issued the summons and lodge a denial complaint, giving details of the other vehicle. Check with a traffic branch or MyBayar after the complaint is resolved.",
+    "answer_zh": "如果 PDRM 罚单记录显示你的车牌号，但涉及的不是你的车辆，MyBayar 常见问题指引你到开单的交通部门提交否认投诉，并提供另一车辆的资料。处理后可通过交通部门或 MyBayar 查询记录是否撤销。",
+    "jurisdiction": "Malaysia — PDRM summonses",
+    "sources": [{"title": "MyBayar PDRM — General FAQ", "url": "https://mybayar.rmp.gov.my/en/page/faq"}]
+  }
+]

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malaysia Legal Source Assistant</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brandmark">§</span><span>Malaysia Legal<br><b>Source Assistant</b></span></div>
+      <a class="source-link" href="https://jtksm.mohr.gov.my/en/" target="_blank" rel="noopener noreferrer">Official sources ↗</a>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">MALAYSIA · SOURCE-GROUNDED INFORMATION</div>
+        <h1>先查来源，<br><em>再理解规则。</em></h1>
+        <p>查询马来西亚半岛雇佣规则与交通罚单程序。每条回答附政府来源；资料不足时会明确说明。</p>
+        <div class="tags"><span>中文 / English</span><span>政府来源</span><span>可追溯引用</span></div>
+      </section>
+      <section class="workspace" aria-label="Legal question assistant">
+        <div class="panel-head"><div><span class="step">01 / ASK</span><h2>你的问题</h2></div><span class="status-dot">本地演示</span></div>
+        <form id="ask-form">
+          <label for="domain">选择主题</label>
+          <select id="domain" name="domain"><option value="auto">自动识别</option><option value="employment">雇佣 / Employment</option><option value="traffic">交通 / Traffic</option></select>
+          <label for="question">问题内容</label>
+          <textarea id="question" name="question" maxlength="2000" rows="4" placeholder="例如：在马来西亚半岛，每周最长工作时间是多少？" required></textarea>
+          <div class="form-footer"><span>请勿输入姓名、车牌号或身份证号码。</span><button id="ask-button" type="submit">查询官方资料 <span>→</span></button></div>
+        </form>
+        <div class="examples"><span>试试这些问题</span><button type="button" data-question="在马来西亚半岛，每周最长工作时间是多少？" data-domain="employment">每周工时</button><button type="button" data-question="How many days of annual leave do employees get?" data-domain="employment">Annual leave</button><button type="button" data-question="收到 JPJ 不可和解罚单怎么办？" data-domain="traffic">JPJ 罚单</button><button type="button" data-question="PDRM 罚单上的车不是我的怎么办？" data-domain="traffic">错误罚单</button></div>
+      </section>
+      <section id="result" class="result hidden" aria-live="polite"></section>
+      <section class="scope"><span class="step">02 / SCOPE</span><h2>适用范围</h2><div class="scope-grid"><div><b>雇佣</b><p>马来西亚半岛与纳闽。沙巴、砂拉越的劳动法规另行适用。</p></div><div><b>交通</b><p>仅覆盖已收录的 JPJ 与 PDRM 官方程序，不能判断个案胜算。</p></div><div><b>更新</b><p>资料核对日期：2026-12-07。处理真实事务前请复核来源。</p></div></div></section>
+    </main>
+    <footer><span>Made as a portfolio prototype · Information only, not legal advice</span><span>No questions are stored</span></footer>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
