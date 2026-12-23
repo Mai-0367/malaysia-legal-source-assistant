@@ -7,7 +7,7 @@ from assistant import CARDS, ask
 class RetrievalTests(unittest.TestCase):
     def test_source_on_every_answer(self):
         for card in CARDS:
-            result = ask(max(card["keywords"], key=len), card["domain"])
+            result = ask(" ".join(card["keywords"][:3]), card["domain"])
             self.assertEqual(result["topic_id"], card["id"])
             self.assertEqual(result["status"], "answered", card["id"])
             self.assertTrue(result["sources"], card["id"])
