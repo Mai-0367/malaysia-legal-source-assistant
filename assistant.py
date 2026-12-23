@@ -17,6 +17,18 @@ PERSONAL_DECISION_WORDS = (
     "我的合同合法吗", "合同是否合法", "我会赢吗", "要不要起诉", "帮我写申诉",
 )
 
+# Topics that share words with the cards ("work", "apply", "JPJ") but are not covered by them.
+OUT_OF_SCOPE_WORDS = (
+    "visa", "work permit", "employment pass", "immigration", "passport", "road tax", "renew", "renewal",
+    "签证", "工作准证", "移民", "护照", "路税", "续期",
+)
+# Everyday words that only point to a card when the question also names the card's subject.
+WEAK_WORDS = {"apply", "pay", "online", "discount", "reduce", "court", "ticket", "适用", "范围", "法庭", "缴费", "线上付款"}
+ANCHOR_WORDS = {
+    "employment": ("employment act", "employment law", "labour law", "labor law", "雇佣法", "劳动法"),
+    "traffic": ("jpj", "pdrm", "summons", "summon", "traffic fine", "traffic ticket", "compound", "罚单", "传票", "交通罚款"),
+}
+
 
 def _language(question: str) -> str:
     return "zh" if re.search(r"[\u3400-\u9fff]", question) else "en"
@@ -59,6 +71,9 @@ def ask(question: str, domain: str = "auto") -> dict:
     if any(_contains(q, phrase) for phrase in PERSONAL_DECISION_WORDS):
         return _abstain(language, "personal")
 
+    if any(_contains(q, word) for word in OUT_OF_SCOPE_WORDS):
+        return _abstain(language, "unknown")
+
     employment_question = domain == "employment" or (domain == "auto" and any(w in q for w in EMPLOYMENT_WORDS))
     traffic_question = domain == "traffic" or (domain == "auto" and any(w in q for w in TRAFFIC_WORDS))
     if employment_question and not traffic_question and ("sabah" in q or "sarawak" in q or "沙巴" in q or "砂拉越" in q):
@@ -68,7 +83,9 @@ def ask(question: str, domain: str = "auto") -> dict:
     scored: list[tuple[float, dict]] = []
     generic = {"jpj", "pdrm", "summons", "罚单", "传票", "employment act", "雇佣法"}
     for card in candidates:
-        hits = [term for term in card["keywords"] if _contains(q, term)]
+        anchored = any(_contains(q, word) for word in ANCHOR_WORDS[card["domain"]])
+        hits = [term for term in card["keywords"]
+                if _contains(q, term) and (anchored or term.casefold() not in WEAK_WORDS)]
         if not hits:
             continue
         # Prefer specific multiword intents over a generic shared word such as "summons".

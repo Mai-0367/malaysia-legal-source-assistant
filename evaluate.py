@@ -13,6 +13,11 @@ CASES = [
     ("PDRM 罚单上的车不是我的怎么办？", "traffic", "pdrm_wrong_vehicle"),
     ("沙巴的雇佣法规定每周工作几小时？", "employment", None),
     ("Can you help me with a divorce case?", "auto", None),
+    ("How do I apply for a work visa?", "auto", None),
+    ("怎么申请工作签证？", "employment", None),
+    ("How can I pay my rent online?", "auto", None),
+    ("How do I renew my JPJ driving licence online?", "traffic", None),
+    ("Does the Employment Act apply in Penang?", "auto", "employment_scope"),
 ]
 
 
